@@ -1,0 +1,6 @@
+> + check
+> unusedDependencyOverridesWarn
+-> unusedDependencyOverridesError
+> set ThisBuild / unusedDependencyOverridesFilter := { lib => (lib.groupId != "org.apache.pekko") }
+-> check
+> unusedDependencyOverridesError
