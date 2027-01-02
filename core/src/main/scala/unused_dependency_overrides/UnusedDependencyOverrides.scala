@@ -1,7 +1,6 @@
 package unused_dependency_overrides
 
 import sbt.*
-import sbt.Def
 import sbt.Keys.*
 import sbtcompat.PluginCompat
 import sbtcompat.PluginCompat.*
